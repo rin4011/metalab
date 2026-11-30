@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MetaLab — Personal League of Legends Statistics</title>
+<style>
+  body { font-family: sans-serif; margin: 2rem auto; max-width: 44rem; padding: 0 1rem; line-height: 1.6; color: #1a1a1a; }
+  h1 { font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 2rem; }
+  .muted { color: #555; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<h1>MetaLab</h1>
+<p>MetaLab is a personal, non-commercial League of Legends statistics tool built for a single user. It collects JP1 match data through the Riot Games API and aggregates win rates for rune pages, item builds and Arena augments in Summoner's Rift (ranked solo/duo, queue 420) and Arena (queue 1700), broken down by champion, role and patch. Aggregated statistics are shown in a private web app together with the data source, patch and sample size.</p>
+<h2>How it works</h2>
+<p>Collection uses Match-V5 (match IDs by puuid and match details, asia.api.riotgames.com) and League-V4 (Challenger / Grandmaster / Master league entries as seed players, jp1.api.riotgames.com), plus Data Dragon for static data and icons. Collection seeds from JP1 high-tier league puuids and expands through the participants of matches already collected. Only matches from the current patch are aggregated. Requests are throttled to about 45 per minute and stop on repeated 403/429 responses. No personally identifiable information is stored beyond in-game data returned by the API itself, and raw API data is not redistributed to third parties.</p>
+<h2>Data honesty</h2>
+<p>Every statistic is displayed with its patch and sample size. Anything that could not be fetched is shown as no data rather than estimated. As of 2026-11-30, self-collected data covers Summoner's Rift and Arena. ARAM Mayhem match data could not be confirmed as available through the public Match-V5 API, so no self-collected Mayhem statistics are claimed.</p>
+<h2>Disclaimer</h2>
+<p class="muted">MetaLab isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+</body>
+</html>
